@@ -1,7 +1,7 @@
 "use client";
 
 import { useTranslations } from "next-intl";
-import { LayoutDashboard, Users, User, Settings, SquareStack } from "lucide-react";
+import { LayoutDashboard, Users, User, Settings, SquareStack, ListTodo } from "lucide-react";
 import { Link, usePathname } from "@/i18n/navigation";
 import {
   Sidebar,
@@ -23,6 +23,7 @@ export function AppSidebar() {
     { label: t("dashboard"),  href: "/",           icon: LayoutDashboard },
     { label: t("components"), href: "/components",  icon: SquareStack },
     { label: t("users"),      href: "/users",       icon: Users },
+    { label: t("todos"),      href: "/todos",       icon: ListTodo },
     { label: t("profile"),    href: "/profile",     icon: User },
     { label: t("settings"),   href: "/settings",    icon: Settings },
   ] as const;

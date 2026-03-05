@@ -36,6 +36,7 @@
     "dashboard": "Dashboard",
     "components": "Components",
     "users": "Users",
+    "todos": "Todos",
     "profile": "Profile",
     "settings": "Settings"
   }
