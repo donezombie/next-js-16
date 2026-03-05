@@ -1,0 +1,42 @@
+{
+  "home": {
+    "title": "Chào mừng",
+    "description": "Ứng dụng Next.js với xác thực người dùng.",
+    "signIn": "Đăng nhập",
+    "goToDashboard": "Đến trang quản trị",
+    "demoCredentials": "Tài khoản thử:"
+  },
+  "login": {
+    "title": "Đăng nhập",
+    "description": "Nhập thông tin đăng nhập để truy cập tài khoản của bạn",
+    "username": "Tên đăng nhập",
+    "usernamePlaceholder": "Nhập tên đăng nhập",
+    "password": "Mật khẩu",
+    "passwordPlaceholder": "Nhập mật khẩu",
+    "submit": "Đăng nhập",
+    "submitting": "Đang đăng nhập...",
+    "invalidCredentials": "Tên đăng nhập hoặc mật khẩu không đúng.",
+    "demo": "Thử nghiệm:"
+  },
+  "private": {
+    "title": "Trang quản trị",
+    "subtitle": "Chào mừng trở lại! Bạn đang xem trang được bảo vệ.",
+    "profile": "Hồ sơ",
+    "profileDescription": "Thông tin tài khoản của bạn",
+    "usernameLabel": "Tên đăng nhập",
+    "roleLabel": "Vai trò",
+    "roleValue": "Quản trị viên",
+    "quickActions": "Thao tác nhanh",
+    "quickActionsDescription": "Quản lý phiên của bạn",
+    "goHome": "Về trang chủ"
+  },
+  "nav": {
+    "appName": "MyApp",
+    "signOut": "Đăng xuất",
+    "dashboard": "Trang chủ",
+    "components": "Thành phần",
+    "users": "Người dùng",
+    "profile": "Hồ sơ",
+    "settings": "Cài đặt"
+  }
+}

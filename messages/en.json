@@ -1,0 +1,42 @@
+{
+  "home": {
+    "title": "Welcome",
+    "description": "A Next.js app with authentication.",
+    "signIn": "Sign In",
+    "goToDashboard": "Go to Dashboard",
+    "demoCredentials": "Demo credentials:"
+  },
+  "login": {
+    "title": "Sign in",
+    "description": "Enter your credentials to access your account",
+    "username": "Username",
+    "usernamePlaceholder": "Enter your username",
+    "password": "Password",
+    "passwordPlaceholder": "Enter your password",
+    "submit": "Sign in",
+    "submitting": "Signing in...",
+    "invalidCredentials": "Invalid username or password.",
+    "demo": "Demo:"
+  },
+  "private": {
+    "title": "Dashboard",
+    "subtitle": "Welcome back! You are viewing a protected page.",
+    "profile": "Profile",
+    "profileDescription": "Your account information",
+    "usernameLabel": "Username",
+    "roleLabel": "Role",
+    "roleValue": "Administrator",
+    "quickActions": "Quick Actions",
+    "quickActionsDescription": "Manage your session",
+    "goHome": "Go Home"
+  },
+  "nav": {
+    "appName": "MyApp",
+    "signOut": "Sign out",
+    "dashboard": "Dashboard",
+    "components": "Components",
+    "users": "Users",
+    "profile": "Profile",
+    "settings": "Settings"
+  }
+}
