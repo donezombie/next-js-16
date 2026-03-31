@@ -40,20 +40,30 @@ export function DocsNav() {
 
   useEffect(() => {
     const allIds = NAV_SECTIONS.flatMap((s) => s.items.map((i) => i.id));
-    const observers: IntersectionObserver[] = [];
+    const intersecting = new Set<string>();
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            intersecting.add(entry.target.id);
+          } else {
+            intersecting.delete(entry.target.id);
+          }
+        });
+        // Pick the topmost intersecting section (first in DOM order)
+        const topmost = allIds.find((id) => intersecting.has(id));
+        if (topmost) setActiveId(topmost);
+      },
+      { rootMargin: "-10% 0px -75% 0px" }
+    );
 
     allIds.forEach((id) => {
       const el = document.getElementById(id);
-      if (!el) return;
-      const observer = new IntersectionObserver(
-        ([entry]) => { if (entry.isIntersecting) setActiveId(id); },
-        { rootMargin: "-10% 0px -75% 0px" }
-      );
-      observer.observe(el);
-      observers.push(observer);
+      if (el) observer.observe(el);
     });
 
-    return () => observers.forEach((o) => o.disconnect());
+    return () => observer.disconnect();
   }, []);
 
   return (
