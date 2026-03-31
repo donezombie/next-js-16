@@ -54,6 +54,8 @@
     "posts": "Posts",
     "profile": "Profile",
     "settings": "Settings",
-    "docs": "Docs"
+    "docs": "Docs",
+    "menuGroup": "Menu",
+    "devGroup": "Dev"
   }
 }

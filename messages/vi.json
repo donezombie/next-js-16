@@ -54,6 +54,8 @@
     "posts": "Bài viết",
     "profile": "Hồ sơ",
     "settings": "Cài đặt",
-    "docs": "Tài liệu"
+    "docs": "Tài liệu",
+    "menuGroup": "Menu",
+    "devGroup": "Dev"
   }
 }

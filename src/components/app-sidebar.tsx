@@ -43,7 +43,7 @@ export function AppSidebar() {
 
       <SidebarContent>
         <SidebarGroup>
-          <SidebarGroupLabel>Menu</SidebarGroupLabel>
+          <SidebarGroupLabel>{t("menuGroup")}</SidebarGroupLabel>
           <SidebarGroupContent>
             <SidebarMenu>
               {navItems.map((item) => (
@@ -61,7 +61,7 @@ export function AppSidebar() {
         </SidebarGroup>
 
         <SidebarGroup>
-          <SidebarGroupLabel>Dev</SidebarGroupLabel>
+          <SidebarGroupLabel>{t("devGroup")}</SidebarGroupLabel>
           <SidebarGroupContent>
             <SidebarMenu>
               {devItems.map((item) => (
