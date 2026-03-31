@@ -175,7 +175,9 @@ function DialogPreview() {
           </DialogDescription>
         </DialogHeader>
         <DialogFooter>
-          <Button variant="outline">Cancel</Button>
+          <DialogClose asChild>
+            <Button variant="outline">Cancel</Button>
+          </DialogClose>
           <Button variant="destructive">Confirm</Button>
         </DialogFooter>
       </DialogContent>
