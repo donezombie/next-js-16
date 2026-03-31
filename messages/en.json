@@ -30,6 +30,20 @@
     "quickActionsDescription": "Manage your session",
     "goHome": "Go Home"
   },
+  "posts": {
+    "title": "Posts",
+    "searchPlaceholder": "Search by title...",
+    "filterByUser": "Filter by user",
+    "all": "All",
+    "user": "User",
+    "colUser": "User",
+    "colTitle": "Title",
+    "colBody": "Body",
+    "loading": "Loading...",
+    "error": "Failed to load posts.",
+    "noResults": "No results found.",
+    "showing": "{count} of {total} posts"
+  },
   "nav": {
     "appName": "MyApp",
     "signOut": "Sign out",
@@ -37,7 +51,9 @@
     "components": "Components",
     "users": "Users",
     "todos": "Todos",
+    "posts": "Posts",
     "profile": "Profile",
-    "settings": "Settings"
+    "settings": "Settings",
+    "docs": "Docs"
   }
 }

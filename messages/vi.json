@@ -30,6 +30,20 @@
     "quickActionsDescription": "Quản lý phiên của bạn",
     "goHome": "Về trang chủ"
   },
+  "posts": {
+    "title": "Bài viết",
+    "searchPlaceholder": "Tìm kiếm theo tiêu đề...",
+    "filterByUser": "Lọc theo người dùng",
+    "all": "Tất cả",
+    "user": "Người dùng",
+    "colUser": "Người dùng",
+    "colTitle": "Tiêu đề",
+    "colBody": "Nội dung",
+    "loading": "Đang tải...",
+    "error": "Không thể tải bài viết.",
+    "noResults": "Không tìm thấy kết quả.",
+    "showing": "{count} / {total} bài viết"
+  },
   "nav": {
     "appName": "MyApp",
     "signOut": "Đăng xuất",
@@ -37,7 +51,9 @@
     "components": "Thành phần",
     "users": "Người dùng",
     "todos": "Việc cần làm",
+    "posts": "Bài viết",
     "profile": "Hồ sơ",
-    "settings": "Cài đặt"
+    "settings": "Cài đặt",
+    "docs": "Tài liệu"
   }
 }
