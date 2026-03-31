@@ -126,6 +126,21 @@ npm run lint     # Run ESLint
 
 ---
 
+## Create Simple Page Skill
+
+The `create-simple-page` skill scaffolds a complete filtered table page. Trigger it by saying things like:
+
+- "Create a page for orders"
+- "Add a list page for products with columns: id, name, category, price"
+- "Make a page with a table to display invoices"
+- "Build a users list page with a search filter"
+- "I need a page to show products filtered by category"
+- "Show posts in a table with a filter by author"
+
+Each invocation generates the page component, a React Query hook, a sidebar nav entry, and i18n translations for both English and Vietnamese.
+
+---
+
 ## Smart Form System
 
 Field components connect to `react-hook-form` automatically — no `control` or `render` props needed:
