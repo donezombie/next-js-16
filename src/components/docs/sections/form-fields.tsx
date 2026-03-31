@@ -105,14 +105,15 @@ function SelectFieldPreview() {
   );
 }
 
+const ALL: AsyncSelectOption[] = [
+  { value: "react",   label: "React" },
+  { value: "vue",     label: "Vue" },
+  { value: "angular", label: "Angular" },
+  { value: "svelte",  label: "Svelte" },
+  { value: "solidjs", label: "SolidJS" },
+];
+
 function AsyncSelectFieldPreview() {
-  const ALL: AsyncSelectOption[] = [
-    { value: "react",   label: "React" },
-    { value: "vue",     label: "Vue" },
-    { value: "angular", label: "Angular" },
-    { value: "svelte",  label: "Svelte" },
-    { value: "solidjs", label: "SolidJS" },
-  ];
   const loadOptions = useCallback(
     (search: string): Promise<AsyncSelectOption[]> =>
       new Promise((res) =>
@@ -121,7 +122,6 @@ function AsyncSelectFieldPreview() {
           res(q ? ALL.filter((o) => o.label.toLowerCase().includes(q)) : ALL);
         }, 300)
       ),
-    // eslint-disable-next-line react-hooks/exhaustive-deps
     []
   );
   const form = useForm({ defaultValues: { skill: null, skills: [] } });

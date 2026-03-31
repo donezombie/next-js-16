@@ -24,6 +24,7 @@ export interface ComponentDocProps {
 
 export function ComponentDoc({ id, name, description, props, preview, code }: ComponentDocProps) {
   const [tab, setTab] = useState<"preview" | "code">("preview");
+  const panelId = `${id}-panel`;
 
   return (
     <section id={id} className="scroll-mt-6 space-y-4">
@@ -64,9 +65,11 @@ export function ComponentDoc({ id, name, description, props, preview, code }: Co
           {(["preview", "code"] as const).map((t) => (
             <button
               key={t}
+              id={`${id}-tab-${t}`}
               role="tab"
               type="button"
               aria-selected={tab === t}
+              aria-controls={panelId}
               onClick={() => setTab(t)}
               className={cn(
                 "px-4 py-2 text-sm font-medium capitalize transition-colors",
@@ -79,7 +82,7 @@ export function ComponentDoc({ id, name, description, props, preview, code }: Co
             </button>
           ))}
         </div>
-        <div role="tabpanel" className="p-4">
+        <div id={panelId} role="tabpanel" className="p-4">
           {tab === "preview" ? preview : <CodeBlock code={code} />}
         </div>
       </div>

@@ -15,9 +15,13 @@ export function CodeBlock({ code, language = "tsx" }: CodeBlockProps) {
   const [copied, setCopied] = useState(false);
 
   const copy = async () => {
-    await navigator.clipboard.writeText(code);
-    setCopied(true);
-    setTimeout(() => setCopied(false), 2000);
+    try {
+      await navigator.clipboard.writeText(code);
+      setCopied(true);
+      setTimeout(() => setCopied(false), 2000);
+    } catch {
+      console.warn("Failed to copy to clipboard");
+    }
   };
 
   return (
