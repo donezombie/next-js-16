@@ -25,6 +25,7 @@ export function CodeBlock({ code, language = "tsx" }: CodeBlockProps) {
       <Button
         variant="ghost"
         size="icon"
+        aria-label={copied ? "Copied" : "Copy code"}
         className="absolute right-2 top-2 z-10 h-7 w-7 text-slate-400 hover:text-white"
         onClick={copy}
       >
