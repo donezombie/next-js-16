@@ -85,6 +85,8 @@ export function Form<T extends FieldValues>({
 
 // Re-exported for advanced usage
 export { FormMessage, FormDescription };
+export type { MultiSelectOption } from "@/components/ui/multi-select";
+export type { AsyncSelectOption } from "@/components/ui/async-select";
 
 // ─── InputField ───────────────────────────────────────────────────────────────
 

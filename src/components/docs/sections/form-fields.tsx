@@ -5,8 +5,7 @@ import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { z } from "zod";
 import { Button } from "@/components/ui/button";
-import { type AsyncSelectOption } from "@/components/ui/async-select";
-import { type MultiSelectOption } from "@/components/ui/multi-select";
+import { type AsyncSelectOption, type MultiSelectOption } from "@/components/ui/form-fields";
 import {
   Form,
   InputField,
