@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import type { ReactNode } from "react";
 import { cn } from "@/lib/utils";
 import { CodeBlock } from "./code-block";
 
@@ -17,7 +18,7 @@ export interface ComponentDocProps {
   name: string;
   description: string;
   props: PropDef[];
-  preview: React.ReactNode;
+  preview: ReactNode;
   code: string;
 }
 
@@ -59,10 +60,13 @@ export function ComponentDoc({ id, name, description, props, preview, code }: Co
       )}
 
       <div className="overflow-hidden rounded-lg border">
-        <div className="flex border-b bg-slate-50">
+        <div role="tablist" className="flex border-b bg-slate-50">
           {(["preview", "code"] as const).map((t) => (
             <button
               key={t}
+              role="tab"
+              type="button"
+              aria-selected={tab === t}
               onClick={() => setTab(t)}
               className={cn(
                 "px-4 py-2 text-sm font-medium capitalize transition-colors",
@@ -75,7 +79,7 @@ export function ComponentDoc({ id, name, description, props, preview, code }: Co
             </button>
           ))}
         </div>
-        <div className="p-4">
+        <div role="tabpanel" className="p-4">
           {tab === "preview" ? preview : <CodeBlock code={code} />}
         </div>
       </div>
